@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, " />
   <title>ศาลเจ้าปึงเถ่ากงม่าขอนแก่น · Intro</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Kanit:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{
       --intro-duration:45s;--navy:#0d0b10;--navy-2:#1a1020;--maroon:#44101f;--gold:#f2c46b;--gold-light:#ffe5b1;--white:#fff6eb;--white-dim:#d7c8bc;--white-faint:#9a8a7a;--red:#c91f3d;}
     *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
-    html,body{width:100%;height:100%;overflow:hidden;background:#000;font-family:'Noto Sans Thai','Kanit',sans-serif;}
+    html,body{width:100%;height:100%;overflow:hidden;background:#000;font-family:'Noto Sans Thai',sans-serif;}
     body{background:radial-gradient(circle at 50% 0%, rgba(201,31,61,.25) 0%, transparent 42%),radial-gradient(circle at 50% 100%, rgba(242,196,107,.12) 0%, transparent 44%),linear-gradient(180deg,#44101f 0%,#1a1020 38%,#0d0b10 100%);color:var(--white);}
     #intro-screen{position:fixed;inset:0;overflow:hidden;opacity:1;transition:opacity .8s ease;}
     #intro-screen.fade-out{opacity:0;}
@@ -19,8 +19,8 @@
     .particle{position:absolute;width:3px;height:3px;border-radius:50%;background:radial-gradient(circle,#fff3bf 0%,#f2c46b 45%,transparent 70%);opacity:0;animation:floatUp var(--dur,8s) ease-in-out infinite var(--delay,0s);}
     @keyframes floatUp{0%{opacity:0;transform:translateY(0) scale(.5)}18%{opacity:.85}80%{opacity:.45}100%{opacity:0;transform:translateY(-110vh) scale(1.45)}}
     .intro-header{position:absolute;top:26px;left:18px;right:18px;z-index:5;text-align:center;pointer-events:none;}
-    .intro-pre{font-family:'Cinzel',serif;font-size:9px;letter-spacing:4px;color:rgba(242,196,107,.72);margin-bottom:7px;}
-    .intro-title{font-family:'Noto Serif Thai',serif;font-size:clamp(19px,5vw,28px);font-weight:700;line-height:1.45;text-shadow:0 0 30px rgba(242,196,107,.45),0 2px 8px rgba(0,0,0,.7);}
+    .intro-pre{font-family:'Noto Sans Thai',sans-serif;font-size:9px;letter-spacing:4px;color:rgba(242,196,107,.72);margin-bottom:7px;}
+    .intro-title{font-family:'Noto Sans Thai',sans-serif;font-size:clamp(19px,5vw,28px);font-weight:700;line-height:1.45;text-shadow:0 0 30px rgba(242,196,107,.45),0 2px 8px rgba(0,0,0,.7);}
     .intro-sub{margin-top:5px;font-size:12px;color:var(--white-faint);letter-spacing:.4px;}
     .stage{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;padding:108px 20px 118px;}
     .timeline-wrap{position:relative;width:min(440px,100%);height:100%;max-height:620px;}
@@ -42,21 +42,21 @@
     .photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.48));pointer-events:none;}
     .photo img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 5s ease;}
     .history-card.show .photo img{transform:scale(1.14);}
-    .year{margin-top:8px;font-family:'Cinzel',serif;font-size:12px;letter-spacing:2px;color:var(--gold-light);text-shadow:0 0 14px rgba(242,196,107,.4);}
-    .caption{margin-top:3px;font-family:'Noto Serif Thai',serif;font-size:13px;line-height:1.45;color:var(--white);}
+    .year{margin-top:8px;font-family:'Noto Sans Thai',sans-serif;font-size:12px;letter-spacing:2px;color:var(--gold-light);text-shadow:0 0 14px rgba(242,196,107,.4);}
+    .caption{margin-top:3px;font-family:'Noto Sans Thai',sans-serif;font-size:13px;line-height:1.45;color:var(--white);}
     .controls{position:absolute;left:16px;right:16px;bottom:22px;z-index:20;display:flex;flex-direction:column;gap:10px;align-items:center;}
     .progress{width:min(380px,100%);height:4px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.12);border:1px solid rgba(242,196,107,.15);}
     .progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#a06010,#f2c46b,#ffe5b1);box-shadow:0 0 12px rgba(242,196,107,.7);}
     .progress-fill.playing{animation:progressFill var(--intro-duration) linear forwards;}@keyframes progressFill{from{width:0%}to{width:100%}}
     .button-row{display:flex;gap:10px;justify-content:center;align-items:center;width:100%;flex-wrap:wrap;}
-    .btn{appearance:none;border:none;cursor:pointer;touch-action:manipulation;font-family:'Noto Serif Thai','Noto Sans Thai',sans-serif;border-radius:999px;min-height:46px;padding:12px 22px;font-size:14px;font-weight:700;transition:transform .18s ease, filter .18s ease, background .18s ease;}
+    .btn{appearance:none;border:none;cursor:pointer;touch-action:manipulation;font-family:'Noto Sans Thai',sans-serif;border-radius:999px;min-height:46px;padding:12px 22px;font-size:14px;font-weight:700;transition:transform .18s ease, filter .18s ease, background .18s ease;}
     .btn:active{transform:scale(.96);}#btn-start,#btn-start-card{color:#1a0e00;background:linear-gradient(135deg,#c8901a,#f2c46b,#ffe5b1);box-shadow:0 8px 28px rgba(242,196,107,.35),0 0 0 1px rgba(255,229,177,.35) inset;min-width:178px;}
     #btn-skip{color:rgba(255,229,177,.92);background:rgba(10,6,16,.62);border:1px solid rgba(242,196,107,.38);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);min-width:126px;}
     .hint{font-size:11px;color:rgba(255,246,235,.62);text-align:center;line-height:1.5;}
     .tap-layer{position:absolute;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.18);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);transition:opacity .35s ease, visibility .35s ease;}
     .tap-layer.hidden{opacity:0;visibility:hidden;pointer-events:none;}
     .start-card{width:min(360px,88vw);text-align:center;padding:26px 22px;border-radius:22px;background:linear-gradient(170deg,rgba(26,16,32,.88),rgba(13,11,16,.92));border:1px solid rgba(242,196,107,.35);box-shadow:0 22px 70px rgba(0,0,0,.6),0 0 40px rgba(242,196,107,.12);}
-    .start-icon{font-size:42px;margin-bottom:10px;filter:drop-shadow(0 0 18px rgba(242,196,107,.55));}.start-title{font-family:'Noto Serif Thai',serif;font-size:20px;font-weight:700;margin-bottom:6px;}.start-desc{font-size:13px;color:var(--white-dim);line-height:1.8;margin-bottom:18px;}
+    .start-icon{font-size:42px;margin-bottom:10px;filter:drop-shadow(0 0 18px rgba(242,196,107,.55));}.start-title{font-family:'Noto Sans Thai',sans-serif;font-size:20px;font-weight:700;margin-bottom:6px;}.start-desc{font-size:13px;color:var(--white-dim);line-height:1.8;margin-bottom:18px;}
     .audio-fallback{display:none;margin-top:7px;font-size:11px;color:rgba(255,229,177,.75);}.audio-fallback.show{display:block;}
 
     /* KHOMJIW NARRATOR */
@@ -151,7 +151,7 @@
     @media (max-width:520px){.stage{padding:108px 16px 118px;}.timeline-wrap{max-height:610px;}.history-card{width:calc(50% - 14px);}.history-card.left{right:calc(50% + 14px);}.history-card.right{left:calc(50% + 14px);}.history-card.left .dot{right:-22px;}.history-card.right .dot{left:-22px;}.caption{font-size:12px;}.year{font-size:11px;}.photo{border-radius:13px;}}
     @media (max-height:680px){.intro-header{top:18px;}.intro-title{font-size:18px;}.intro-sub{display:none;}.stage{padding-top:86px;padding-bottom:104px;}.timeline-wrap{max-height:500px;}.history-card{min-height:105px;}.caption{font-size:11px;}.year{font-size:10px;margin-top:5px;}.controls{bottom:14px;}}
   .tap-layer{background:linear-gradient(180deg,rgba(35,8,17,.25),rgba(57,13,25,.88) 70%),url('images/history3.jpg') center/cover no-repeat;backdrop-filter:none;overflow:auto;padding:16px;align-items:safe center}.start-card{width:min(440px,100%);background:rgba(57,13,25,.88);padding:24px;border-color:#e8c57c88;box-shadow:0 12px 48px #0005}.welcome-logo{width:84px;height:84px;object-fit:contain}.welcome-kicker{font-size:11px;letter-spacing:2px;color:#e8c57c;margin:8px 0}.start-title{font-size:clamp(23px,5vw,32px);line-height:1.45;color:#ffe5b1}.start-desc{font-size:15px;color:#fff6eb}.welcome-enter,.welcome-history#btn-start-card{display:block;width:100%;text-decoration:none;font-family:'Noto Sans Thai',sans-serif;font-size:16px;margin:8px 0;border-radius:12px}.welcome-enter{background:#e8c57c;color:#390d19}.welcome-history#btn-start-card{background:transparent;color:#ffe5b1;border:1px solid #e8c57c88;box-shadow:none}.welcome-version{display:block;color:#e8c57c;font-size:11px;margin-top:12px}@media(orientation:landscape) and (max-height:540px){.start-card{padding:12px 20px;width:min(620px,96vw)}.welcome-logo{width:48px;height:48px}.start-title{font-size:21px}.start-desc{margin-bottom:6px;font-size:13px}.welcome-kicker{margin:3px}.welcome-enter,.welcome-history#btn-start-card{min-height:44px;padding:9px;margin:5px 0}.welcome-version{margin-top:4px}}@media(prefers-reduced-motion:reduce){.bg-glow,.particle{animation:none}} </style>
-<style>.tap-layer{background:linear-gradient(90deg,rgba(35,8,15,.91),rgba(35,8,15,.32)),url('pano/pano_front.jpg') center/cover no-repeat!important;justify-content:flex-start!important;padding:clamp(16px,6vw,80px)!important}.start-card{background:transparent!important;border:0!important;box-shadow:none!important;text-align:left!important;width:min(460px,100%)!important}.welcome-logo{width:88px;height:88px;object-fit:contain}.start-title{font-size:clamp(26px,4vw,42px)!important;line-height:1.35}.start-desc{font-size:15px!important;color:#fff1d5!important}.welcome-enter,.welcome-history,.welcome-video{display:block;text-align:center;min-height:46px;padding:12px;margin:10px 0;border-radius:10px}.welcome-video{color:#ffe5b1;border:1px solid #e8c57c88;text-decoration:none}.welcome-version{opacity:.8}@media(max-width:600px){.tap-layer{background:linear-gradient(0deg,#270b15 8%,rgba(39,11,21,.88) 45%,rgba(39,11,21,.15)),url('pano/pano_front.jpg') center/cover no-repeat!important;align-items:flex-end!important;padding:16px!important}.start-card{padding:12px!important}}@media(orientation:landscape) and (max-height:540px){.welcome-logo{width:48px;height:48px}.start-title{font-size:24px!important}.welcome-enter,.welcome-history,.welcome-video{min-height:40px;padding:8px;margin:5px 0}}</style><style>.tap-layer:not(.hidden){z-index:1000;pointer-events:auto}.start-card{position:relative;z-index:1;pointer-events:auto}.welcome-enter,.welcome-video{position:relative;pointer-events:auto;touch-action:manipulation}</style></head>
+<style>.tap-layer{background:linear-gradient(90deg,rgba(35,8,15,.91),rgba(35,8,15,.32)),url('pano/pano_front.jpg') center/cover no-repeat!important;justify-content:flex-start!important;padding:clamp(16px,6vw,80px)!important}.start-card{background:transparent!important;border:0!important;box-shadow:none!important;text-align:left!important;width:min(460px,100%)!important}.welcome-logo{width:88px;height:88px;object-fit:contain}.start-title{font-size:clamp(26px,4vw,42px)!important;line-height:1.35}.start-desc{font-size:15px!important;color:#fff1d5!important}.welcome-enter,.welcome-history,.welcome-video{display:block;text-align:center;min-height:46px;padding:12px;margin:10px 0;border-radius:10px}.welcome-video{color:#ffe5b1;border:1px solid #e8c57c88;text-decoration:none}.welcome-version{opacity:.8}@media(max-width:600px){.tap-layer{background:linear-gradient(0deg,#270b15 8%,rgba(39,11,21,.88) 45%,rgba(39,11,21,.15)),url('pano/pano_front.jpg') center/cover no-repeat!important;align-items:flex-end!important;padding:16px!important}.start-card{padding:12px!important}}@media(orientation:landscape) and (max-height:540px){.welcome-logo{width:48px;height:48px}.start-title{font-size:24px!important}.welcome-enter,.welcome-history,.welcome-video{min-height:40px;padding:8px;margin:5px 0}}</style><style>.tap-layer:not(.hidden){z-index:1000;pointer-events:auto}.start-card{position:relative;z-index:1;pointer-events:auto}.welcome-enter,.welcome-video{position:relative;pointer-events:auto;touch-action:manipulation}</style><style>html,body,button,input,textarea,select,option,svg text{font-family:'Noto Sans Thai',sans-serif!important}</style></head>
 <body>
   <main id="intro-screen">
     <div class="bg-glow"></div><div id="particles"></div>
@@ -174,7 +174,7 @@
     
       <div class="controls"><div class="progress"><div class="progress-fill" id="progressFill"></div></div><div class="button-row"><button class="btn" id="btn-start" type="button">เริ่มรับชม</button><button class="btn" id="btn-skip" type="button">ข้ามเข้าสู่ทัวร์</button></div><div class="hint">โคมจิ๋วจะบรรยายตามภาพ แล้วพาเข้าสู่ Virtual Tour อัตโนมัติ</div><div class="voice-note" id="voiceNote">หากบางเครื่องไม่มีเสียงพูด ระบบยังเล่นภาพต่อได้ตามปกติ</div></div>
     
-    <div class="tap-layer" id="tapLayer"><div class="start-card"><img class="welcome-logo" src="images/logo.png" alt="ตราศาลเจ้า"><div class="welcome-kicker">VIRTUAL TOUR · 360°</div><h2 class="start-title">ศาลเจ้าปึงเถ่ากงม่า<br>ขอนแก่น</h2><div class="start-desc">สัมผัสบรรยากาศศาลเจ้าเสมือนจริง<br>จากทุกที่ ทุกเวลา</div><a class="btn welcome-enter" href="tour.html?v=2.2.0&enter=1">เข้าสู่ศาลเจ้า 360°</a><button class="btn welcome-history" id="btn-start-card" type="button">ชมประวัติศาลเจ้า · 45 วินาที</button><a class="welcome-video" href="video-tour.html?v=2.2.0">รับชม Video Tour</a><small class="welcome-version">Virtual Tour · V2.2.0</small></div></div>
+    <div class="tap-layer" id="tapLayer"><div class="start-card"><img class="welcome-logo" src="images/logo.png" alt="ตราศาลเจ้า"><div class="welcome-kicker">VIRTUAL TOUR · 360°</div><h2 class="start-title">ศาลเจ้าปึงเถ่ากงม่า<br>ขอนแก่น</h2><div class="start-desc">สัมผัสบรรยากาศศาลเจ้าเสมือนจริง<br>จากทุกที่ ทุกเวลา</div><a class="btn welcome-enter" href="tour.html?v=2.2.1&enter=1">เข้าสู่ศาลเจ้า 360°</a><button class="btn welcome-history" id="btn-start-card" type="button">ชมประวัติศาลเจ้า · 45 วินาที</button><a class="welcome-video" href="video-tour.html?v=2.2.1">รับชม Video Tour</a><small class="welcome-version">Virtual Tour · V2.2.1</small></div></div>
       <!-- INTRO BACKGROUND MUSIC -->
     <audio id="introMusic"
            src="audio/intro-theme.mp3"
@@ -184,7 +184,7 @@
   </main>
   <script>
     const INTRO_DURATION = 45000;
-    const TOUR_URL = "tour.html?v=2.2.0&enter=1";
+    const TOUR_URL = "tour.html?v=2.2.1&enter=1";
 
     const cards = [
       {
