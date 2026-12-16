@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
 <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
 <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Kanit:wght@300;400;500;600;700;800&family=Noto+Serif+Thai:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /*
 =================================================================
@@ -58,7 +58,7 @@
   --red:#c91f3d;--ink:#0d0b10;
 }
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circle at top,#44101f 0%,#1a1020 34%,#0d0b10 100%);font-family:'Noto Sans Thai','Kanit',sans-serif;}
+html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circle at top,#44101f 0%,#1a1020 34%,#0d0b10 100%);font-family:Noto Sans Thai,sans-serif;}
 .screen{position:fixed;inset:0;z-index:10;display:none;}
 .screen.active{display:block;}
 
@@ -93,14 +93,14 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 @keyframes shimmer-line{0%,100%{opacity:.5}50%{opacity:1}}
 @keyframes diamond-spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
 .shrine-title-main{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:clamp(20px,5.5vw,28px);font-weight:700;
   color:var(--white);text-align:center;line-height:1.5;margin-bottom:4px;
   text-shadow:0 0 30px rgba(242,196,107,.4),0 2px 4px rgba(0,0,0,.5);
   animation:fadeUp 1s ease .1s both;
 }
 .shrine-title-en{
-  font-family:'Cinzel',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:10px;letter-spacing:4px;
   color:var(--gold-light);
   text-align:center;margin-bottom:4px;
@@ -144,7 +144,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
   background:linear-gradient(135deg,rgba(201,31,61,.25),rgba(42,26,46,.8));
   border:1px solid rgba(242,196,107,.55);
   color:var(--gold-light);
-  font-family:'Noto Serif Thai',serif;font-size:17px;font-weight:600;
+  font-family:Noto Sans Thai,sans-serif;font-size:17px;font-weight:600;
   border-radius:6px;cursor:pointer;touch-action:manipulation;
   box-shadow:
     0 0 20px rgba(242,196,107,.2),
@@ -181,7 +181,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
   pointer-events:none;
 }
 .hud-title{
-  font-family:'Noto Serif Thai',serif;font-size:14px;font-weight:600;
+  font-family:Noto Sans Thai,sans-serif;font-size:14px;font-weight:600;
   color:var(--white);letter-spacing:.3px;
   text-shadow:0 1px 8px rgba(0,0,0,.8);
 }
@@ -396,7 +396,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 /* ข้อมูล — ด้านขวา */
 .deity-info-col{flex:1;min-width:0;}
 .deity-name-th{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:18px;font-weight:700;
   color:var(--white);margin-bottom:3px;line-height:1.35;
   text-shadow:0 0 20px rgba(242,196,107,.35);
@@ -462,7 +462,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
   border:1px solid rgba(255,255,255,.15);
   background:rgba(255,255,255,.05);
   color:var(--white);
-  font-family:'Noto Serif Thai',serif;font-size:15px;font-weight:600;
+  font-family:Noto Sans Thai,sans-serif;font-size:15px;font-weight:600;
   border-radius:12px;cursor:pointer;
   display:flex;align-items:center;justify-content:center;gap:8px;
   touch-action:manipulation;
@@ -473,7 +473,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
   padding:14px;border:none;
   background:linear-gradient(135deg,#d4a030,#a06010,#c8901a);
   color:#1a0e00;
-  font-family:'Noto Serif Thai',serif;font-size:15px;font-weight:700;
+  font-family:Noto Sans Thai,sans-serif;font-size:15px;font-weight:700;
   border-radius:12px;cursor:pointer;
   display:flex;align-items:center;justify-content:center;gap:8px;
   touch-action:manipulation;
@@ -498,7 +498,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 #worship-modal.open{display:flex;}
 .worship-modal-box{width:100%;max-width:420px;background:var(--navy-2);border:1px solid rgba(74,144,217,.3);border-radius:16px;overflow:hidden;}
 .worship-modal-header{padding:14px 18px;border-bottom:1px solid rgba(74,144,217,.15);display:flex;justify-content:space-between;align-items:center;}
-.worship-modal-title{font-family:'Noto Serif Thai',serif;font-size:15px;color:var(--white);}
+.worship-modal-title{font-family:Noto Sans Thai,sans-serif;font-size:15px;color:var(--white);}
 .btn-close-modal{background:transparent;border:none;color:var(--white-dim);font-size:20px;cursor:pointer;padding:4px 8px;touch-action:manipulation;}
 .worship-video-wrap{width:100%;aspect-ratio:9/16;background:#000;display:flex;align-items:center;justify-content:center;max-height:50vh;position:relative;}
 #worship-iframe{position:absolute;inset:0;width:100%;height:100%;border:none;display:none;}
@@ -520,17 +520,17 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 .page-back-btn{align-self:flex-start;background:transparent;border:none;color:var(--sky-light);font-size:13px;cursor:pointer;touch-action:manipulation;padding:4px 0;margin-bottom:12px;}
 .donate-header{width:100%;max-width:440px;text-align:center;margin-bottom:18px;}
 .donate-deity-icon{font-size:40px;margin-bottom:8px;}
-.donate-title{font-family:'Noto Serif Thai',serif;font-size:20px;font-weight:700;color:var(--white);margin-bottom:4px;}
+.donate-title{font-family:Noto Sans Thai,sans-serif;font-size:20px;font-weight:700;color:var(--white);margin-bottom:4px;}
 .donate-sub{font-size:13px;color:var(--sky-light);}
 .donate-form{width:100%;max-width:440px;background:rgba(255,255,255,.03);border:1px solid rgba(74,144,217,.2);border-radius:16px;padding:20px;margin-bottom:16px;}
 .form-group{margin-bottom:14px;}
 .form-label{font-size:12px;color:var(--white-dim);margin-bottom:6px;display:block;}
-.form-input{width:100%;padding:11px 14px;background:rgba(255,255,255,.05);border:1px solid rgba(74,144,217,.25);border-radius:8px;color:var(--white);font-size:14px;font-family:'Noto Sans Thai',sans-serif;outline:none;}
+.form-input{width:100%;padding:11px 14px;background:rgba(255,255,255,.05);border:1px solid rgba(74,144,217,.25);border-radius:8px;color:var(--white);font-size:14px;font-family:Noto Sans Thai,sans-serif;outline:none;}
 .form-input:focus{border-color:var(--sky);}
 .form-input::placeholder{color:var(--white-faint);}
 textarea.form-input{height:65px;resize:none;}
 .amount-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;}
-.amount-chip{padding:5px 14px;border:1px solid rgba(74,144,217,.3);background:transparent;color:var(--white-dim);border-radius:20px;font-size:13px;cursor:pointer;touch-action:manipulation;font-family:'Noto Sans Thai',sans-serif;}
+.amount-chip{padding:5px 14px;border:1px solid rgba(74,144,217,.3);background:transparent;color:var(--white-dim);border-radius:20px;font-size:13px;cursor:pointer;touch-action:manipulation;font-family:Noto Sans Thai,sans-serif;}
 .amount-chip.selected{background:rgba(74,144,217,.2);border-color:var(--sky);color:var(--sky-light);}
 .payment-section{margin-bottom:14px;}
 .payment-label{font-size:12px;color:var(--white-dim);margin-bottom:10px;display:block;}
@@ -558,7 +558,7 @@ textarea.form-input{height:65px;resize:none;}
 #slip-preview img{width:100%;border-radius:8px;border:1px solid rgba(74,144,217,.3);}
 #slip-verify-status{margin-top:8px;font-size:13px;text-align:center;min-height:18px;}
 .verify-ok{color:#4CAF50;}
-.btn-submit-donate{width:100%;padding:14px;background:linear-gradient(135deg,var(--gold),#a06e10);color:var(--ink);font-family:'Noto Serif Thai',serif;font-size:16px;font-weight:700;border:none;border-radius:10px;cursor:pointer;touch-action:manipulation;margin-top:10px;}
+.btn-submit-donate{width:100%;padding:14px;background:linear-gradient(135deg,var(--gold),#a06e10);color:var(--ink);font-family:Noto Sans Thai,sans-serif;font-size:16px;font-weight:700;border:none;border-radius:10px;cursor:pointer;touch-action:manipulation;margin-top:10px;}
 .btn-submit-donate:disabled{opacity:.4;}
 
 /* CERTIFICATE */
@@ -567,7 +567,7 @@ textarea.form-input{height:65px;resize:none;}
 .cert-wrap{min-height:100%;display:flex;flex-direction:column;align-items:center;padding:20px 20px 40px;}
 .cert-success-icon{font-size:52px;margin-bottom:12px;margin-top:16px;animation:cert-pop .6s cubic-bezier(.34,1.6,.64,1);}
 @keyframes cert-pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
-.cert-success-title{font-family:'Noto Serif Thai',serif;font-size:20px;font-weight:700;color:var(--white);margin-bottom:4px;text-align:center;}
+.cert-success-title{font-family:Noto Sans Thai,sans-serif;font-size:20px;font-weight:700;color:var(--white);margin-bottom:4px;text-align:center;}
 .cert-success-sub{font-size:13px;color:var(--sky-light);text-align:center;margin-bottom:24px;}
 .cert-card{width:100%;max-width:380px;background:linear-gradient(160deg,#fdf8ef,#f5e8c0);border:2px solid var(--gold);border-radius:4px;position:relative;overflow:hidden;margin-bottom:20px;box-shadow:0 8px 40px rgba(200,144,26,.4);}
 .cert-corner{position:absolute;font-size:18px;opacity:.3;}
@@ -576,12 +576,12 @@ textarea.form-input{height:65px;resize:none;}
 .cert-border{position:absolute;inset:5px;border:1px solid rgba(200,144,26,.5);border-radius:2px;pointer-events:none;}
 .cert-inner{padding:24px 20px;text-align:center;}
 .cert-logo{width:52px;height:52px;object-fit:contain;border-radius:6px;background:#fff;padding:4px;margin:0 auto 6px;display:block;}
-.cert-shrine-name-th{font-family:'Noto Serif Thai',serif;font-size:13px;font-weight:700;color:var(--red);margin-bottom:2px;}
+.cert-shrine-name-th{font-family:Noto Sans Thai,sans-serif;font-size:13px;font-weight:700;color:var(--red);margin-bottom:2px;}
 .cert-shrine-name-en{font-size:9px;color:#666;margin-bottom:12px;}
 .cert-divider{border:none;border-top:1px solid rgba(200,144,26,.4);margin:8px 0;}
 .cert-label{font-size:9px;color:#888;margin-bottom:2px;}
-.cert-headline{font-family:'Noto Serif Thai',serif;font-size:16px;font-weight:700;color:var(--red);margin-bottom:12px;}
-.cert-donor-name{font-family:'Noto Serif Thai',serif;font-size:18px;font-weight:700;color:var(--red);margin-bottom:3px;}
+.cert-headline{font-family:Noto Sans Thai,sans-serif;font-size:16px;font-weight:700;color:var(--red);margin-bottom:12px;}
+.cert-donor-name{font-family:Noto Sans Thai,sans-serif;font-size:18px;font-weight:700;color:var(--red);margin-bottom:3px;}
 .cert-amount{font-size:12px;color:#444;margin-bottom:3px;}
 .cert-deity-name{font-size:11px;color:#666;margin-bottom:3px;}
 .cert-wish{font-size:10px;color:#777;font-style:italic;margin-bottom:12px;padding:0 6px;line-height:1.7;}
@@ -589,7 +589,7 @@ textarea.form-input{height:65px;resize:none;}
 .cert-seal{width:56px;height:56px;border-radius:50%;border:2px solid rgba(139,26,26,.4);display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-size:22px;background:rgba(139,26,26,.05);}
 .cert-signature{font-size:9px;color:#999;}
 .cert-actions{width:100%;max-width:380px;display:flex;flex-direction:column;gap:10px;}
-.btn-download-cert{padding:14px;background:linear-gradient(135deg,var(--gold),#a06e10);border:none;color:var(--ink);font-family:'Noto Serif Thai',serif;font-size:15px;font-weight:700;border-radius:8px;cursor:pointer;touch-action:manipulation;display:flex;align-items:center;justify-content:center;gap:8px;}
+.btn-download-cert{padding:14px;background:linear-gradient(135deg,var(--gold),#a06e10);border:none;color:var(--ink);font-family:Noto Sans Thai,sans-serif;font-size:15px;font-weight:700;border-radius:8px;cursor:pointer;touch-action:manipulation;display:flex;align-items:center;justify-content:center;gap:8px;}
 .btn-back-tour-final{background:transparent;border:none;color:var(--white-dim);font-size:13px;cursor:pointer;padding:8px;touch-action:manipulation;}
 
 /* ===== STAMP SYSTEM ===== */
@@ -609,7 +609,7 @@ textarea.form-input{height:65px;resize:none;}
 #stamp-fab.visible{display:flex;}
 #stamp-fab:active{transform:scale(.96);}
 .fab-icon{font-size:22px;line-height:1;}
-.fab-label{font-size:12px;font-weight:700;color:#1a0e00;font-family:'Noto Serif Thai',sans-serif;}
+.fab-label{font-size:12px;font-weight:700;color:#1a0e00;font-family:Noto Sans Thai,sans-serif;}
 .fab-count{font-size:11px;color:rgba(26,14,0,.7);font-weight:600;}
 @keyframes fab-glow{
   0%,100%{box-shadow:0 4px 20px rgba(200,144,26,.4),0 0 0 1px rgba(242,196,107,.3);}
@@ -651,7 +651,7 @@ textarea.form-input{height:65px;resize:none;}
   text-align:center;position:relative;
 }
 .stamp-modal-title{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:17px;font-weight:700;color:var(--gold-light);
   text-shadow:0 0 20px rgba(242,196,107,.4);
   margin-bottom:4px;
@@ -733,7 +733,7 @@ textarea.form-input{height:65px;resize:none;}
   margin:0 18px 18px;width:calc(100% - 36px);
   padding:14px;border:none;border-radius:12px;
   background:linear-gradient(135deg,#c8901a,#f2c46b,#a06010);
-  color:#1a0e00;font-family:'Noto Serif Thai',serif;
+  color:#1a0e00;font-family:Noto Sans Thai,sans-serif;
   font-size:15px;font-weight:700;cursor:pointer;
   touch-action:manipulation;
   box-shadow:0 4px 20px rgba(200,144,26,.4);
@@ -777,16 +777,16 @@ textarea.form-input{height:65px;resize:none;}
 .fortune-deity-icon{font-size:40px;margin-bottom:6px;display:block;}
 .fortune-shrine-name{
   font-size:10px;letter-spacing:3px;color:rgba(242,196,107,.6);
-  font-family:'Cinzel',serif;margin-bottom:10px;
+  font-family:Noto Sans Thai,sans-serif;margin-bottom:10px;
 }
 .fortune-title{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:20px;font-weight:700;color:var(--gold-light);
   text-shadow:0 0 25px rgba(242,196,107,.5);
   margin-bottom:4px;
 }
 .fortune-number{
-  font-family:'Cinzel',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:48px;font-weight:700;
   color:var(--gold-light);
   text-shadow:0 0 30px rgba(242,196,107,.6),0 0 60px rgba(200,144,26,.4);
@@ -816,7 +816,7 @@ textarea.form-input{height:65px;resize:none;}
 .fortune-text{
   font-size:14px;color:var(--white-dim);
   line-height:2;text-align:center;
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   white-space:pre-line;
 }
 .fortune-wish-label{
@@ -833,7 +833,7 @@ textarea.form-input{height:65px;resize:none;}
 .btn-fortune-share{
   padding:13px;border:none;border-radius:12px;
   background:linear-gradient(135deg,#c8901a,#f2c46b);
-  color:#1a0e00;font-family:'Noto Serif Thai',serif;
+  color:#1a0e00;font-family:Noto Sans Thai,sans-serif;
   font-size:14px;font-weight:700;cursor:pointer;
   touch-action:manipulation;
   display:flex;align-items:center;justify-content:center;gap:8px;
@@ -853,7 +853,7 @@ textarea.form-input{height:65px;resize:none;}
   color:#1a0e00;
   padding:10px 20px;border-radius:30px;
   font-size:13px;font-weight:700;
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   box-shadow:0 4px 20px rgba(200,144,26,.5);
   opacity:0;transition:all .4s cubic-bezier(.34,1.3,.64,1);
   pointer-events:none;white-space:nowrap;
@@ -1039,7 +1039,7 @@ textarea.form-input{height:65px;resize:none;}
   50%{transform:translateY(-6px);}
 }
 .popup-title{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:18px;font-weight:700;
   color:var(--gold-light);margin-bottom:8px;
   text-shadow:0 0 20px rgba(242,196,107,.5);
@@ -1064,7 +1064,7 @@ textarea.form-input{height:65px;resize:none;}
   border:none;border-radius:30px;
   color:#1a0e00;font-weight:700;font-size:14px;
   cursor:pointer;touch-action:manipulation;
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
 }
 
 /* FORTUNE DEITY GRID */
@@ -1150,7 +1150,7 @@ textarea.form-input{height:65px;resize:none;}
 .line-reward-header{padding:22px 20px 10px;text-align:center;}
 .line-reward-icon{font-size:48px;display:block;margin-bottom:8px;}
 .line-reward-title{
-  font-family:'Noto Serif Thai',serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size:18px;font-weight:700;color:var(--gold-light);margin-bottom:4px;
 }
 .line-reward-sub{font-size:12px;color:var(--white-faint);}
@@ -1163,7 +1163,7 @@ textarea.form-input{height:65px;resize:none;}
 }
 .line-code-label{font-size:11px;color:rgba(6,199,85,.7);margin-bottom:6px;}
 .line-code-value{
-  font-family:'Cinzel',serif;font-size:22px;font-weight:700;
+  font-family:Noto Sans Thai,sans-serif;font-size:22px;font-weight:700;
   color:#06C755;letter-spacing:4px;
   text-shadow:0 0 20px rgba(6,199,85,.4);
 }
@@ -1221,7 +1221,7 @@ textarea.form-input{height:65px;resize:none;}
   to   { opacity:1; transform: scale(1) translateY(0); }
 }
 .khomjiw-bubble-text {
-  font-family: 'Noto Serif Thai', serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size: 12px;
   color: rgba(255,220,140,.9);
   line-height: 1.6;
@@ -1315,7 +1315,7 @@ textarea.form-input{height:65px;resize:none;}
 }
 .chat-header-icon { font-size: 20px; }
 .chat-header-title {
-  font-family: 'Noto Serif Thai', serif;
+  font-family:Noto Sans Thai,sans-serif;
   font-size: 13px;
   font-weight: 700;
   color: rgba(242,196,107,.9);
@@ -1349,7 +1349,7 @@ textarea.form-input{height:65px;resize:none;}
   font-size: 12.5px;
   color: var(--white-dim,rgba(255,255,255,.8));
   line-height: 1.7;
-  font-family: 'Noto Serif Thai', serif;
+  font-family:Noto Sans Thai,sans-serif;
 }
 .chat-quick-btns {
   display: flex;
@@ -1366,7 +1366,7 @@ textarea.form-input{height:65px;resize:none;}
   color: rgba(242,196,107,.8);
   cursor: pointer;
   touch-action: manipulation;
-  font-family: 'Noto Serif Thai', serif;
+  font-family:Noto Sans Thai,sans-serif;
   transition: background .15s;
 }
 .chat-quick-btn:active { background: rgba(242,196,107,.2); }
@@ -1384,7 +1384,7 @@ textarea.form-input{height:65px;resize:none;}
   padding: 8px 14px;
   font-size: 12px;
   color: #fff;
-  font-family: 'Noto Serif Thai', serif;
+  font-family:Noto Sans Thai,sans-serif;
   outline: none;
 }
 .chat-input::placeholder { color: rgba(255,255,255,.3); }
@@ -1442,7 +1442,7 @@ textarea.form-input{height:65px;resize:none;}
   .khomjiw-img { width: 60px !important; }
   .chat-messages { max-height: 180px; }
 }
-#screen-landing{background:linear-gradient(180deg,#390d19cc,#390d19f5),url('images/history3.jpg') center/cover fixed}.landing-content{max-width:560px;padding:20px 20px 24px;min-height:100dvh}.logo-wrap{margin-bottom:6px}.logo-img{width:96px;height:96px;padding:0;animation:none}.blue-divider{margin-bottom:6px}.shrine-title-main{font-size:clamp(22px,5vw,30px)}.shrine-title-sub{margin-bottom:12px;color:#e8c57c}.landscape-notice{order:5;margin:10px 0 0;padding:8px}.notice-icon,.notice-title{display:none}.notice-desc{font-size:12px}.stamp-promo-banner{order:4;margin:12px 0 0;padding:9px 12px}.stamp-promo-text{font-size:13px}.btn-enter{order:2;width:100%;background:#e8c57c;color:#390d19;border-radius:12px;padding:12px;font-family:'Noto Sans Thai',sans-serif;font-weight:700;letter-spacing:0}.intro-video-btn{order:3;width:100%;margin-top:8px;min-height:44px}.info-tags{order:6;margin-top:10px}.landing-version{order:7;color:#e8c57c;font-size:11px;margin-top:10px}@media(orientation:landscape) and (max-height:540px){.landing-content{padding:10px;max-width:640px}.logo-img{width:52px;height:52px}.shrine-title-main{font-size:21px}.shrine-title-sub{margin-bottom:6px}.stamp-promo-banner{margin-top:6px}.landscape-notice{display:none}.info-tags{margin-top:5px}} </style>
+#screen-landing{background:linear-gradient(180deg,#390d19cc,#390d19f5),url('images/history3.jpg') center/cover fixed}.landing-content{max-width:560px;padding:20px 20px 24px;min-height:100dvh}.logo-wrap{margin-bottom:6px}.logo-img{width:96px;height:96px;padding:0;animation:none}.blue-divider{margin-bottom:6px}.shrine-title-main{font-size:clamp(22px,5vw,30px)}.shrine-title-sub{margin-bottom:12px;color:#e8c57c}.landscape-notice{order:5;margin:10px 0 0;padding:8px}.notice-icon,.notice-title{display:none}.notice-desc{font-size:12px}.stamp-promo-banner{order:4;margin:12px 0 0;padding:9px 12px}.stamp-promo-text{font-size:13px}.btn-enter{order:2;width:100%;background:#e8c57c;color:#390d19;border-radius:12px;padding:12px;font-family:Noto Sans Thai,sans-serif;font-weight:700;letter-spacing:0}.intro-video-btn{order:3;width:100%;margin-top:8px;min-height:44px}.info-tags{order:6;margin-top:10px}.landing-version{order:7;color:#e8c57c;font-size:11px;margin-top:10px}@media(orientation:landscape) and (max-height:540px){.landing-content{padding:10px;max-width:640px}.logo-img{width:52px;height:52px}.shrine-title-main{font-size:21px}.shrine-title-sub{margin-bottom:6px}.stamp-promo-banner{margin-top:6px}.landscape-notice{display:none}.info-tags{margin-top:5px}} </style>
 
 <script>
   if(window.self !== window.top){
@@ -1454,7 +1454,7 @@ textarea.form-input{height:65px;resize:none;}
 <style>#tour-hud{padding:10px 100px 12px 12px;background:linear-gradient(#260b15e8,transparent)}.hud-title{font-size:clamp(12px,2.4vw,18px)!important}.hud-sub{font-size:12px!important}#btn-back-map{top:8px;right:8px;min-height:38px;background:#390d19e8;color:#ffe5b1;border-color:#e8c57c88}#scene-nav{bottom:8px;left:8px;right:8px;transform:none;justify-content:center;gap:4px;flex-wrap:wrap;padding:5px;border-radius:12px;background:#390d19e8;max-width:660px;margin:auto}.scene-dot,.scene-dot.active{width:auto!important;height:auto!important;min-height:36px;min-width:44px;padding:6px 9px;border-radius:7px;font:500 12px 'Noto Sans Thai',sans-serif;color:#ffe5b1;background:#641923;border:1px solid #e8c57c55;transform:none!important;box-shadow:none!important}.scene-dot.active{background:#e8c57c;color:#390d19}.scene-label-text{display:none!important}#tour-hint{bottom:58px;white-space:normal;width:min(90%,500px);font-size:11px;color:white}#daynight-toggle{bottom:88px;left:8px}.dn-btn{min-height:36px;font-size:12px!important}#stamp-fab{bottom:132px;left:8px;height:42px;animation:none}.khomjiw-container{top:auto!important;bottom:86px!important;right:8px!important}.khomjiw-img{width:clamp(66px,13vw,110px)!important;height:auto!important}.khomjiw-bubble{max-width:160px;background:#390d19ed!important;border-color:#e8c57c88!important}.khomjiw-bubble-text{font-size:12px!important}#khomjiw-chat,#deity-card{background:linear-gradient(150deg,#641923,#260b15)!important}.chat-header,.deity-audio{border-color:#e8c57c55!important}.chat-quick-btn,.btn-close-panel{min-height:40px}.deity-history{line-height:1.7!important}.landing-version{color:#e8c57c}@media(max-width:420px){.scene-dot,.scene-dot.active{font-size:11px;padding:5px 6px}#tour-hint{bottom:84px}#daynight-toggle{bottom:112px}#stamp-fab{bottom:156px}.khomjiw-container{bottom:110px!important}}@media(orientation:landscape) and (max-height:480px){#tour-hint{display:none}#daynight-toggle{bottom:60px}#stamp-fab{bottom:102px}.khomjiw-container{bottom:56px!important}.khomjiw-bubble{display:none!important}}button:focus-visible,a:focus-visible{outline:2px solid #ffe5b1;outline-offset:2px}</style>
 <style id="theme-v220">
 :root{--gold:#e8c57c;--gold-light:#ffe5b1;--vt-wine:#641923;--vt-dark:#300c18;--vt-cream:#fff3dc}
-body,button,input,textarea{font-family:'Noto Sans Thai',sans-serif}
+body,button,input,textarea{font-family:Noto Sans Thai,sans-serif}
 #tour-hud{padding:12px 110px 20px 14px;background:linear-gradient(180deg,#300c18f5,#300c1800)}
 .hud-title{font-weight:700;line-height:1.4}.hud-sub{color:#ffe5b1!important}
 #btn-back-map{border-radius:10px;min-height:44px}
@@ -1478,7 +1478,7 @@ body,button,input,textarea{font-family:'Noto Sans Thai',sans-serif}
 #deity-card{max-height:88dvh;max-width:620px}
 .deity-main-row{padding:18px;gap:14px}.deity-name-th{color:#ffe5b1!important;font-weight:700}.deity-history{font-size:15px!important;line-height:1.8!important;color:#fff3dc!important}
 .deity-offerings,.deity-audio,.worship-steps{background:#300c1866;border:1px solid #e8c57c44;border-radius:12px}
-.deity-actions button,.btn-back-worship,.btn-submit-donate,.btn-download-cert,.page-back-btn{min-height:44px;border-radius:10px;font-family:'Noto Sans Thai',sans-serif}
+.deity-actions button,.btn-back-worship,.btn-submit-donate,.btn-download-cert,.page-back-btn{min-height:44px;border-radius:10px;font-family:Noto Sans Thai,sans-serif}
 .btn-worship,.btn-submit-donate,.btn-download-cert{background:#e8c57c!important;color:#300c18!important}
 .btn-donate,.btn-close-panel,.page-back-btn,.btn-back-worship{background:#641923!important;color:#ffe5b1!important;border:1px solid #e8c57c77}
 #screen-donate,#screen-cert{background:linear-gradient(150deg,#641923,#300c18)!important}
@@ -1496,7 +1496,7 @@ body,button,input,textarea{font-family:'Noto Sans Thai',sans-serif}
 @media(max-width:420px){#scene-nav{left:6px;right:6px}.scene-dot,.scene-dot.active{padding:7px 9px!important;font-size:11px!important}.khomjiw-bubble{max-width:125px}.deity-main-row{padding:12px;gap:10px}}
 @media(orientation:landscape) and (max-height:480px){#daynight-toggle{bottom:64px}#stamp-fab{bottom:116px}.khomjiw-container{bottom:64px!important}.khomjiw-bubble{display:none!important}#deity-card{max-height:92dvh}}
 @media(prefers-reduced-motion:reduce){#khomjiw-chat.open,.khomjiw-bubble,#stamp-fab{animation:none!important}}
-</style></head>
+</style><style>html,body,button,input,textarea,select,option,svg text{font-family:Noto Sans Thai,sans-serif!important}</style></head>
 <body>
 
 <audio id="bg-audio" src="audio/bg_audio.mp3" loop preload="auto"></audio>
@@ -1592,7 +1592,7 @@ box-shadow:
       <span class="info-tag">🔭 360° Panorama</span>
       <span class="info-tag">🏮 7 องค์เทพ</span>
       <span class="info-tag">🪙 ร่วมทำบุญออนไลน์</span>
-    </div><small class="landing-version">Virtual Tour · V2.2.0</small>
+    </div><small class="landing-version">Virtual Tour · V2.2.1</small>
   </div>
 </div>
 
@@ -1601,7 +1601,7 @@ box-shadow:
 <div id="screen-tour" class="screen">
   <div id="pannellum-container"></div>
   <div id="tour-hud">
-    <div class="hud-title">ศาลเจ้าปึงเถ่ากงม่าขอนแก่น <small style="font-size:10px;color:#e8c57c">V2.2.0</small></div>
+    <div class="hud-title">ศาลเจ้าปึงเถ่ากงม่าขอนแก่น <small style="font-size:10px;color:#e8c57c">V2.2.1</small></div>
     <div class="hud-sub" id="hud-sub">ลากนิ้วเพื่อมองรอบ 360°</div>
   </div>
   <button id="btn-back-map">← หน้าหลัก</button>
@@ -2123,7 +2123,7 @@ document.getElementById('btn-back-map').addEventListener('click',()=>{
   stopBgAudio();
  window.speechSynthesis.cancel();
   hideKhomjiw();
-  location.replace('index.html?v=2.2.0');
+  location.replace('index.html?v=2.2.1');
 });
 
 /* PANORAMA */
@@ -2425,8 +2425,8 @@ document.getElementById('btn-download-cert').addEventListener('click',()=>{
     const win=window.open('','_blank','width=420,height=600');
     win.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8">
     <title>ใบอนุโมทนาบุญ</title>
-    <style>body{margin:0;padding:20px;background:#f5e8c0;display:flex;justify-content:center;}
-    .note{text-align:center;font-family:sans-serif;font-size:13px;color:#666;margin-bottom:10px;}
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"><style>body{font-family:Noto Sans Thai,sans-serif;margin:0;padding:20px;background:#f5e8c0;display:flex;justify-content:center;}
+    .note{text-align:center;font-family:Noto Sans Thai,sans-serif;font-size:13px;color:#666;margin-bottom:10px;}
     </style></head><body>
     <div><div class="note">📸 กด Screenshot หรือ Print เพื่อบันทึกใบอนุโมทนา</div>
     ${card.outerHTML}</div></body></html>`);
@@ -2570,7 +2570,7 @@ function stopIntro(){
     audio.currentTime = 0;
   }
 
-  location.replace('index.html?v=2.2.0');
+  location.replace('index.html?v=2.2.1');
 }
 
 function showSlide(i){
@@ -2890,7 +2890,7 @@ function addUserMessage(text){
   const msgs = document.getElementById('chat-messages');
   const div = document.createElement('div');
   div.style.cssText = 'display:flex;justify-content:flex-end;margin:2px 0';
-  div.innerHTML = '<div style="background:rgba(200,144,26,.2);border:1px solid rgba(242,196,107,.3);border-radius:14px 4px 14px 14px;padding:7px 12px;font-size:12px;color:rgba(255,220,140,.9);max-width:80%;font-family:Noto Serif Thai,serif">' + text + '</div>';
+  div.innerHTML = '<div style="background:rgba(200,144,26,.2);border:1px solid rgba(242,196,107,.3);border-radius:14px 4px 14px 14px;padding:7px 12px;font-size:12px;color:rgba(255,220,140,.9);max-width:80%;font-family:Noto Sans Thai,sans-serif">' + text + '</div>';
   msgs.appendChild(div);
   msgs.scrollTop = msgs.scrollHeight;
 }
@@ -3190,7 +3190,7 @@ if(document.readyState !== 'loading') updateStampUI();
 
 function openVideoTour(){
 
-  window.location.href = "video-tour.html?v=2.2.0";
+  window.location.href = "video-tour.html?v=2.2.1";
 
 }
 </script>
