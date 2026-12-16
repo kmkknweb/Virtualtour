@@ -1451,7 +1451,7 @@ textarea.form-input{height:65px;resize:none;}
     });
   }
 </script>
-</head>
+<style>#tour-hud{padding:10px 100px 12px 12px;background:linear-gradient(#260b15e8,transparent)}.hud-title{font-size:clamp(12px,2.4vw,18px)!important}.hud-sub{font-size:12px!important}#btn-back-map{top:8px;right:8px;min-height:38px;background:#390d19e8;color:#ffe5b1;border-color:#e8c57c88}#scene-nav{bottom:8px;left:8px;right:8px;transform:none;justify-content:center;gap:4px;flex-wrap:wrap;padding:5px;border-radius:12px;background:#390d19e8;max-width:660px;margin:auto}.scene-dot,.scene-dot.active{width:auto!important;height:auto!important;min-height:36px;min-width:44px;padding:6px 9px;border-radius:7px;font:500 12px 'Noto Sans Thai',sans-serif;color:#ffe5b1;background:#641923;border:1px solid #e8c57c55;transform:none!important;box-shadow:none!important}.scene-dot.active{background:#e8c57c;color:#390d19}.scene-label-text{display:none!important}#tour-hint{bottom:58px;white-space:normal;width:min(90%,500px);font-size:11px;color:white}#daynight-toggle{bottom:88px;left:8px}.dn-btn{min-height:36px;font-size:12px!important}#stamp-fab{bottom:132px;left:8px;height:42px;animation:none}.khomjiw-container{top:auto!important;bottom:86px!important;right:8px!important}.khomjiw-img{width:clamp(66px,13vw,110px)!important;height:auto!important}.khomjiw-bubble{max-width:160px;background:#390d19ed!important;border-color:#e8c57c88!important}.khomjiw-bubble-text{font-size:12px!important}#khomjiw-chat,#deity-card{background:linear-gradient(150deg,#641923,#260b15)!important}.chat-header,.deity-audio{border-color:#e8c57c55!important}.chat-quick-btn,.btn-close-panel{min-height:40px}.deity-history{line-height:1.7!important}.landing-version{color:#e8c57c}@media(max-width:420px){.scene-dot,.scene-dot.active{font-size:11px;padding:5px 6px}#tour-hint{bottom:84px}#daynight-toggle{bottom:112px}#stamp-fab{bottom:156px}.khomjiw-container{bottom:110px!important}}@media(orientation:landscape) and (max-height:480px){#tour-hint{display:none}#daynight-toggle{bottom:60px}#stamp-fab{bottom:102px}.khomjiw-container{bottom:56px!important}.khomjiw-bubble{display:none!important}}button:focus-visible,a:focus-visible{outline:2px solid #ffe5b1;outline-offset:2px}</style></head>
 <body>
 
 <audio id="bg-audio" src="audio/bg_audio.mp3" loop preload="auto"></audio>
@@ -1547,7 +1547,7 @@ box-shadow:
       <span class="info-tag">🔭 360° Panorama</span>
       <span class="info-tag">🏮 7 องค์เทพ</span>
       <span class="info-tag">🪙 ร่วมทำบุญออนไลน์</span>
-    </div><small class="landing-version">Virtual Tour · V2.0.0</small>
+    </div><small class="landing-version">Virtual Tour · V2.1.0</small>
   </div>
 </div>
 
@@ -1561,14 +1561,14 @@ box-shadow:
   </div>
   <button id="btn-back-map">← หน้าหลัก</button>
   <div id="scene-nav">
-    <div class="scene-dot active" data-scene="front"></div>
-    <div class="scene-dot" data-scene="center"></div>
-    <div class="scene-dot" data-scene="inside"></div>
-    <div class="scene-dot" data-scene="nanning"></div>
-    <div class="scene-dot" data-scene="guanyin_plaza"></div>
+    <button type="button" class="scene-dot active" data-scene="front">หน้าศาล</button>
+    <button type="button" class="scene-dot" data-scene="center">ลานกลาง</button>
+    <button type="button" class="scene-dot" data-scene="inside">ในศาล</button>
+    <button type="button" class="scene-dot" data-scene="nanning">สวนหนานหนิง</button>
+    <button type="button" class="scene-dot" data-scene="guanyin_plaza">ลานกวนอิม</button>
     <span class="scene-label-text" id="scene-label">หน้าศาลเจ้า</span>
   </div>
-  <div id="tour-hint">👆 กดวงกลม <span style="color:var(--sky-light)">สีน้ำเงิน</span> เพื่อเดินทาง · <span style="color:#e05555">สีแดง</span> เพื่อกราบไหว้องค์เทพ</div>
+  <div id="tour-hint">ลากเพื่อชมรอบตัว · กดจุด <span style="color:var(--sky-light)">สีน้ำเงิน</span> เพื่อเดินทาง · <span style="color:#e05555">สีแดง</span> เพื่อกราบไหว้องค์เทพ</div>
 
   <!-- DAY/NIGHT TOGGLE — เพิ่มใหม่เท่านั้น -->
   <div id="daynight-toggle">
@@ -1590,9 +1590,9 @@ box-shadow:
 <div class="khomjiw-container" id="khomjiw-container">
   <div class="khomjiw-bubble" id="khomjiw-bubble" onclick="toggleChat()">
     <div class="khomjiw-bubble-text">
-      AI MODE ✅<br>
+      
       <strong>โคมจิ๋ว</strong>ยินดีเป็นผู้ช่วยคุณครับ<br>
-      กดที่น้องเพื่อถามคำถามได้เลยครับ
+      แตะที่โคมจิ๋วเพื่อสอบถาม
     </div>
   </div>
   <img src="images/khomjiw-open-eye.png" class="khomjiw-img" id="khomjiw-img" alt="โคมจิ๋ว" onclick="toggleChat()">
@@ -2384,7 +2384,7 @@ document.getElementById('btn-download-cert').addEventListener('click',()=>{
     .note{text-align:center;font-family:sans-serif;font-size:13px;color:#666;margin-bottom:10px;}
     </style></head><body>
     <div><div class="note">📸 กด Screenshot หรือ Print เพื่อบันทึกใบอนุโมทนา</div>
-    ${card.outerHTML}</div></body></html>`);
+    ${card.outerHTML}</div><script>window.addEventListener('load',()=>{const q=new URLSearchParams(location.search);if(q.get('enter')==='1'){enterTour();}else if(q.get('video')==='1'){openVideoTour();}});</script></body></html>`);
     win.document.close();
     btn.textContent='💾 ดาวน์โหลดใบอนุโมทนา (PNG)';
     btn.disabled=false;
