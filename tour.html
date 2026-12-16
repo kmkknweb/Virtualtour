@@ -1547,7 +1547,7 @@ box-shadow:
       <span class="info-tag">🔭 360° Panorama</span>
       <span class="info-tag">🏮 7 องค์เทพ</span>
       <span class="info-tag">🪙 ร่วมทำบุญออนไลน์</span>
-    </div><small class="landing-version">Virtual Tour · V2.1.0</small>
+    </div><small class="landing-version">Virtual Tour · V2.1.1</small>
   </div>
 </div>
 
@@ -2384,7 +2384,7 @@ document.getElementById('btn-download-cert').addEventListener('click',()=>{
     .note{text-align:center;font-family:sans-serif;font-size:13px;color:#666;margin-bottom:10px;}
     </style></head><body>
     <div><div class="note">📸 กด Screenshot หรือ Print เพื่อบันทึกใบอนุโมทนา</div>
-    ${card.outerHTML}</div><script>window.addEventListener('load',()=>{const q=new URLSearchParams(location.search);if(q.get('enter')==='1'){enterTour();}else if(q.get('video')==='1'){openVideoTour();}});</script></body></html>`);
+    ${card.outerHTML}</div></body></html>`);
     win.document.close();
     btn.textContent='💾 ดาวน์โหลดใบอนุโมทนา (PNG)';
     btn.disabled=false;
@@ -3186,5 +3186,5 @@ function openVideoTour(){
     </div>
   </div>
 </div>
-</body>
+<script>window.addEventListener('load',()=>{const q=new URLSearchParams(location.search);if(q.get('enter')==='1'){enterTour();}else if(q.get('video')==='1'){openVideoTour();}});</script></body>
 </html>
