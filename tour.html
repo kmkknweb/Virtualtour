@@ -1547,7 +1547,7 @@ box-shadow:
       <span class="info-tag">🔭 360° Panorama</span>
       <span class="info-tag">🏮 7 องค์เทพ</span>
       <span class="info-tag">🪙 ร่วมทำบุญออนไลน์</span>
-    </div><small class="landing-version">Virtual Tour · V2.1.1</small>
+    </div><small class="landing-version">Virtual Tour · V2.1.2</small>
   </div>
 </div>
 
@@ -3104,15 +3104,19 @@ function showLineReward(){
   document.getElementById('line-reward-modal').classList.add('open');
 }
 
+document.addEventListener('DOMContentLoaded',()=>{
 document.getElementById('btn-line-open').addEventListener('click', () => {
   const code = document.getElementById('line-code-value').textContent;
   const msg = encodeURIComponent('สวัสดีครับ ผมเยี่ยมชมครบ 7 องค์เทพแล้ว รหัสของผมคือ: ' + code);
   window.open('https://line.me/ti/p/' + LINE_ID, '_blank');
 });
+});
 
+document.addEventListener('DOMContentLoaded',()=>{
 document.getElementById('btn-line-close').addEventListener('click', () => {
   document.getElementById('line-reward-modal').classList.remove('open');
   document.getElementById('fortune-modal').classList.add('open');
+});
 });
 
 
@@ -3126,8 +3130,10 @@ function showCompletePopup(){
   if(popup){ popup.classList.add('show'); }
   if(fab){ fab.classList.add('complete'); }
 }
+document.addEventListener('DOMContentLoaded',()=>{
 document.getElementById('btn-popup-ok').addEventListener('click', ()=>{
   document.getElementById('stamp-complete-popup').classList.remove('show');
+});
 });
 
 /* init on load - wait for DOM */
@@ -3186,5 +3192,5 @@ function openVideoTour(){
     </div>
   </div>
 </div>
-<script>window.addEventListener('load',()=>{const q=new URLSearchParams(location.search);if(q.get('enter')==='1'){enterTour();}else if(q.get('video')==='1'){openVideoTour();}});</script></body>
+<script>document.addEventListener('DOMContentLoaded',()=>{const q=new URLSearchParams(location.search);if(q.get('enter')==='1'){try{enterTour();}catch(e){console.error(e);showScreen('screen-landing');const b=document.getElementById('btn-enter');b.textContent='ลองเข้าชมอีกครั้ง';}}else if(q.get('video')==='1'){openVideoTour();}});</script></body>
 </html>
